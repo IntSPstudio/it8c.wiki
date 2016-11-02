@@ -1,0 +1,1 @@
+* **Make sha1 string:** `it8c.sha1("text")`
