@@ -1,1 +1,1 @@
-* **Check version:** it8c.version()
+* **Check version:** `it8c.version()`
