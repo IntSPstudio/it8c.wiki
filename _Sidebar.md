@@ -2,4 +2,4 @@
 
 ***[CSV](https://github.com/IntSPstudio/it8c/wiki/Csv)***
 
-***Encryption***
+***[Encryption](https://github.com/IntSPstudio/it8c/wiki/Encryption)***
