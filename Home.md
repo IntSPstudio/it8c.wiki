@@ -1,1 +1,3 @@
-Welcome to the it8c wiki!
+Welcome to the it8c wiki! Here you will see how you can use this library
+
+You can check version: `it8c.version()`
