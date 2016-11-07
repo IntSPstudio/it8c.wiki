@@ -1,4 +1,4 @@
-***[Main](https://github.com/IntSPstudio/it8c/wiki/Main)***
+***[Home](https://github.com/IntSPstudio/it8c/wiki/)***
 
 ***[CSV](https://github.com/IntSPstudio/it8c/wiki/Csv)***
 
