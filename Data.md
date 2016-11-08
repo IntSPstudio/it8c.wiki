@@ -3,8 +3,14 @@
 
 * **Create list:** `it8c.dataCreateList(size,"")`
 * **Print list:** `it8c.dataPrintList(list,"separator")`
+* **Get avarage value:** `it8c.dataCalcAvgList(list)`
+* **Get sum value:** `it8c.dataCalcSumList(list)`
 
 ### ARRAY (2D Array)
 
 * **Create array:** `it8c.dataCreateArray(height,width,"")`
 * **Print array:** `it8c.dataPrintArray(array,"separator")`
+
+### OTHER
+* **Check if input is number/integer:** `it8c.checkIfItIsNumber(input)`
+
