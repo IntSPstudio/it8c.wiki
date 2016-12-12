@@ -12,5 +12,6 @@
 * **Print array:** `it8c.dataPrintArray(array,"separator")`
 
 ### OTHER
+* **Make string to only letters and digits:** `it8c.lettersdigits(input,"")`
 * **Check if input is number/integer:** `it8c.checkIfItIsNumber(input)`
 
