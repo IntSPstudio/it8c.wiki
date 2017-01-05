@@ -5,12 +5,21 @@
 * **Print list:** `it8c.dataPrintList(list,"separator")`
 * **Get avarage value:** `it8c.dataCalcAvgList(list)`
 * **Get sum value:** `it8c.dataCalcSumList(list)`
+* **Check max value:** `it8c.dataCheckMaxValueList(list)`
 * **Check objects:** `it8c.dataCheckListObjects(list)`
+* **Change format (1= Str lower, 2= Str upper, 3= Lettersdigits, 4= Integer):** `it8c.dataChangeListContentFormat(list,mode)`
 
 ### ARRAY (2D Array)
 
 * **Create array:** `it8c.dataCreateArray(height,width,"")`
 * **Print array:** `it8c.dataPrintArray(array,"separator")`
+* **Array to list:** `it8c.dataMakeArrayToList(array)`
+* **Get avarage value:** `it8c.dataCalcAvgArray(array)`
+* **Get sum value:** `it8c.dataCalcSumArray(array)`
+* **Check max value:** `it8c.dataCheckMaxValueArray(array)`
+* **Check objects:** `it8c.dataCheckArrayObjects(array)`
+* **Change format (1= Str lower, 2= Str upper, 3= Lettersdigits, 4= Integer):** `it8c.dataChangeArrayContentFormat(array,mode)`
+* **Extract Column:** `it8c.dataExtractArrayColumn(array,pos)`
 
 ### OTHER
 * **Make string to only letters and digits:** `it8c.lettersdigits(input,"")`
