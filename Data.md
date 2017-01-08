@@ -13,6 +13,7 @@
 
 * **Create array:** `it8c.dataCreateArray(height,width,"")`
 * **Print array:** `it8c.dataPrintArray(array,"separator")`
+* **Array smart print:** `it8c.dataSmrPrintArray(array,"","",0)`
 * **Array to list:** `it8c.dataMakeArrayToList(array)`
 * **Get avarage value:** `it8c.dataCalcAvgArray(array)`
 * **Get sum value:** `it8c.dataCalcSumArray(array)`
