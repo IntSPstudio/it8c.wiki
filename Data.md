@@ -21,6 +21,8 @@
 * **Check objects:** `it8c.dataCheckArrayObjects(array)`
 * **Change format (1= Str lower, 2= Str upper, 3= Lettersdigits, 4= Integer):** `it8c.dataChangeArrayContentFormat(array,mode)`
 * **Extract Column:** `it8c.dataExtractArrayColumn(array,pos)`
+* **Add new row (row = 1D array):** `it8c.dataAddArrayRow(array,row)`
+* **Flip objects:** `it8c.dataFlipArrayObjects(array)`
 
 ### OTHER
 * **Make string to only letters and digits:** `it8c.lettersdigits(input,"")`
