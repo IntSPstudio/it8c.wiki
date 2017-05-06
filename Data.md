@@ -2,12 +2,13 @@
 ### LIST (1D Array)
 
 * **Create list:** `it8c.dataCreateList(size,"")`
-* **Print list:** `it8c.dataPrintList(list,"separator")`
+* **Print list:** `it8c.dataPrintList(list,"\n")`
 * **Get avarage value:** `it8c.dataCalcAvgList(list)`
 * **Get sum value:** `it8c.dataCalcSumList(list)`
 * **Check max value:** `it8c.dataCheckMaxValueList(list)`
 * **Check objects:** `it8c.dataCheckListObjects(list)`
 * **Change format (1= Str lower, 2= Str upper, 3= Lettersdigits, 4= Integer):** `it8c.dataChangeListContentFormat(list,mode)`
+* **Flip objects:** `it8c.dataFlipListObjects(list)`
 
 ### ARRAY (2D Array)
 
