@@ -1,3 +1,2 @@
-* **Read:** `it8c.csvReadFile("filename.csv",";")`
-* **Write:** `it8c.csvWriteFile(csvarray,"filename.csv",";",0)`
-* **Print:** `it8c.csvSimplePrint(csvarray)`
+* **Read:** `it8c.file_read_csv("filename.csv",";")`
+* **Write:** `it8c.file_write_csv(content,"filename.csv",";",0)`
