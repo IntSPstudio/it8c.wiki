@@ -1,11 +1,11 @@
-* **Read 1 line text file:** `it8c.fileRead1LText("file")`
+* **Read 1 line text file:** `it8c.file_read_line("file")`
 
-* **Write 1 line text file:** `it8c.fileWrite1LText("contentline","file")`
+* **Write 1 line text file:** `it8c.file_write_line("contentline","file")`
 
-* **Read text file to list (1D array):** `it8c.fileReadText("file")`
+* **Read text file to list (1D array):** `it8c.file_read_text("file")`
 
-* **Write text list file (1D array):** `it8c.fileWriteTextList("list","file")`
+* **Write text list file (1D array):** `it8c.file_write_text("list","file")`
 
-* **Check if text file exists:** `it8c.fileTextExists("file")`
+* **Check if text file exists:** `it8c.file_exists("file")`
 
-* **Print text file:** `it8c.filePrintText("file")`
+* **Print text file:** `it8c.file_print_text("file")`
